@@ -2,6 +2,17 @@
 
 群成员专属头衔插件。
 
+## 安装方式
+
+将 `/path/to/your/ncatbot` 替换为你的 NcatBot 项目目录。
+
+```bash
+cd /path/to/your/ncatbot/plugins
+git clone https://github.com/GrainRR/ncatbot-plugin-set-group-special-title.git set_group_special_title
+```
+
+安装完成后，重启机器人即可加载插件。
+
 ## 功能
 
 - 群成员申请自己的专属头衔
